@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-11-28T06:16:32Z",
-  "finished_at": "2026-11-28T06:18:34Z",
+  "started_at": "2026-11-28T16:37:27Z",
+  "finished_at": "2026-11-28T16:39:19Z",
   "session": "logged-in",
   "groups": [
     {
@@ -61,10 +61,10 @@
     },
     {
       "group": "1940303396781466",
-      "ok": true,
+      "ok": false,
       "posts_seen": 0,
       "posts_with_link": 0,
-      "error": null
+      "error": "Redirected to login on group navigation"
     },
     {
       "group": "821688796114597",
@@ -85,6 +85,7 @@
     "Group https://www.facebook.com/groups/roadtreking/: Redirected to login on group navigation",
     "Group https://www.facebook.com/groups/144983496980739: Redirected to login on group navigation",
     "Group https://www.facebook.com/groups/881186386331336/: Redirected to login on group navigation",
+    "Group https://www.facebook.com/groups/1940303396781466/: Redirected to login on group navigation",
     "Group https://www.facebook.com/groups/821688796114597/: Redirected to login on group navigation"
   ]
 }
